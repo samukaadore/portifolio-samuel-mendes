@@ -1,7 +1,7 @@
 export const SITE = {
   name: "Samuel Mendes",
   title: "samuel-portifolio",
-  role: "Full Stack Developer",
+  role: "CTO na OstaPechem e Full Stack Developer",
   email: "samuelmendestcsom98@gmail.com",
   phone: "+55 (48) 99983-0056",
   whatsapp: "5548999830056",
@@ -16,7 +16,7 @@ export const SITE = {
 /** Texto da hero — reutilizado em meta tags (WhatsApp, LinkedIn, etc.) */
 export const HERO_BIO = {
   before:
-    "Desenvolvedor Full Stack especializado em React, Next.js, Node.js e TypeScript. Atualmente curso ",
+    "CTO na OstaPechem e desenvolvedor Full Stack especializado em React, Next.js, Node.js e TypeScript. Atualmente curso ",
   after:
     ", unindo fundamentos acadêmicos à experiência prática em produtos digitais de ponta a ponta.",
 } as const;
@@ -27,15 +27,16 @@ export function getHeroBioText(): string {
 
 export const NAV_LINKS = [
   { href: "#work", label: "Projects" },
+  { href: "#integrations", label: "Integrations" },
   { href: "#stacks", label: "Stacks" },
 ] as const;
 
 export const TERMINAL_LINES = [
   "> const dev = new Developer('Samuel Mendes');",
   "> dev.stack = ['React', 'Next.js', 'Node.js', 'TypeScript'];",
-  "> dev.role = 'Full Stack Developer';",
+  "> dev.role = 'CTO @ OstaPechem';",
   "> dev.education = 'Software Engineering (in progress)';",
-  "> dev.experience = 'CTO @ Target Mídia Digital';",
+  "> dev.experience = ['CTO @ OstaPechem', 'CTO @ Target Mídia Digital'];",
   "> dev.languages = ['PT (native)', 'EN (basic)'];",
   "> dev.status = 'open to new opportunities ✓';",
 ] as const;

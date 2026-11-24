@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Bot, Cloud, MessageSquare } from "lucide-react";
 import BentoCardBackground from "@/components/BentoCardBackground";
+import OstapechemCase from "@/components/OstapechemCase";
 import {
   SiAxios,
   SiGoogletagmanager,
@@ -44,6 +45,8 @@ export default function Work() {
             e experiência do usuário.
           </p>
       </div>
+
+      <OstapechemCase />
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-12 md:auto-rows-[320px]">
         {/* Project 1 — Target */}

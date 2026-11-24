@@ -1,13 +1,14 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { Briefcase, Layers, Menu, Terminal, X } from "lucide-react";
+import { Briefcase, Layers, Menu, Plug, Terminal, X } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { NAV_LINKS } from "@/lib/constants";
 
 const DRAWER_LINKS = [
   { href: "#work", label: "Projects", icon: Briefcase },
+  { href: "#integrations", label: "Integrations", icon: Plug },
   { href: "#stacks", label: "Stacks", icon: Layers },
 ] as const;
 
